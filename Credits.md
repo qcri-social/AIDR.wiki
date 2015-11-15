@@ -11,7 +11,7 @@ As of August 2015, the team that is actively contributing to AIDR includes:
 * Dhruv Sharma - Software Developer.
 * Kushalkant Goyal - Software Developer. 
 * Latika Bhurani - Software Developer.
-* [Christine Jackson](christinejnync@gmail.com) - UI/UX Developer.
+* Christine Jackson - UI/UX Developer.
 
 # Project history
 
