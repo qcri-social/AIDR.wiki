@@ -1,5 +1,7 @@
 AIDR is based on supervised machine learning, and described in the following papers and presentations:
 
+1. Muhammad Imran, Patrick Meier, Carlos Castillo, Andre Lesa and Manuel Garcia Herranz: [Enabling Digital Health by Automatic Classification of Short Messages](http://chato.cl/papers/imran_meier_castillo_lesa_garcia_2016_enabling_digital_health_classification_sms.pdf). Short paper to appear in ACM Digital Health 2016.
+
 1. Muhammad Imran, Carlos Castillo, Ji Lucas, Patrick Meier, and Sarah Vieweg: [AIDR: Artificial Intelligence for Disaster Response](http://chato.cl/papers/demo_2014_aidr_artificial_intelligence_disaster_response.pdf). International Conference on World Wide Web (WWW), 2014. Seoul, Korea.
 
 1. Muhammad Imran, Carlos Castillo, Ji Lucas, Patrick Meier, and Jakob Rogstadius: [Coordinating Human and Machine Intelligence to Classify Microblog Communications in Crises](http://chato.cl//papers/iscram_2014_coordinating_human_machine_intelligence_crises.pdf). In proceedings of the ISCRAM'14. Pennsylvania, USA.
