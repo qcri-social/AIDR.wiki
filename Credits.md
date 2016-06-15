@@ -4,7 +4,7 @@
 As of August 2015, the team that is actively contributing to AIDR includes:
 
 * [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Project co-leads.
-* [Muhammad Imran](http://mimran.me/) - Scientist.
+* [Muhammad Imran](http://mimran.me/) - Science lead.
 * [Ji Lucas](http://www.linkedin.com/in/jilucas) - Technical lead.
 * Noora Mohamed Al Emadi - Software Developer.
 * Meghna Singh - Software Developer.
