@@ -4,7 +4,7 @@
 As of August 2016, the team that is actively contributing to AIDR includes:
 
 * [Muhammad Imran](http://mimran.me/) - Science lead.
-* [Wei Gao](http://qcri.org/our-people/bio?pid=44&par=acc&name=WeiGao) - Sciencist.
+* [Wei Gao](http://qcri.org/our-people/bio?pid=44&par=acc&name=WeiGao) - Scientist.
 * [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
 * [Ji Lucas](http://www.linkedin.com/in/jilucas) - Lead Software Architect.
 * Aman Agrawal - Software Developer.
