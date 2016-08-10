@@ -10,7 +10,7 @@ As of August 2016, the team that is actively contributing to AIDR includes:
 * Aman Agrawal - Software Developer.
 * Kushalkant Goyal - Software Developer. 
 * Latika Bhurani - Software Developer.
-* Meghna Singh - Software Developer.
+* [Meghna Singh](https://www.linkedin.com/in/meghnas) - Software Developer.
 * [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
 
 # Alumni
