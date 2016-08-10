@@ -1,17 +1,22 @@
 
 # Current team
 
-As of August 2015, the team that is actively contributing to AIDR includes:
+As of August 2016, the team that is actively contributing to AIDR includes:
 
-* [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Project co-leads.
 * [Muhammad Imran](http://mimran.me/) - Science lead.
-* [Ji Lucas](http://www.linkedin.com/in/jilucas) - Technical lead.
-* Noora Mohamed Al Emadi - Software Developer.
-* Meghna Singh - Software Developer.
-* Dhruv Sharma - Software Developer.
+* [Wei Gao](http://qcri.org/our-people/bio?pid=44&par=acc&name=WeiGao) - Sciencist.
+* [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
+* [Ji Lucas](http://www.linkedin.com/in/jilucas) - Lead Software Architect.
+* Aman Agrawal - Software Developer.
 * Kushalkant Goyal - Software Developer. 
 * Latika Bhurani - Software Developer.
+* Meghna Singh - Software Developer.
 * [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
+
+# Alumni
+* [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Project co-leads.
+* Noora Mohamed Al Emadi - Software Developer.
+* Dhruv Sharma - Software Developer.
 
 # Project history
 
