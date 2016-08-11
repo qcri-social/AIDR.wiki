@@ -20,8 +20,6 @@
 * [[DB Manager]]
  * [[DTO standards]]
  * [[Database schema]]
-* [[Task Manager]]
- * [[Task buffer]]
 * [[Manager]]
  * [[Manager API]]
 * [[Collector]]
@@ -43,8 +41,6 @@
 * [[Trainer]]
  * [[Trainer API]]
  * [[PyBossa Trainer]]
-* [[Analytics]]
- * [[Analytics API]]
 
 ### Design and standards
 
