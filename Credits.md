@@ -3,7 +3,7 @@
 
 As of August 2016, the team that is actively contributing to AIDR includes:
 
-* [Muhammad Imran](http://mimran.me/) - Science lead.
+* [Muhammad Imran](http://mimran.me/) - Project and Science lead.
 * [Wei Gao](http://qcri.org/our-people/bio?pid=44&par=acc&name=WeiGao) - Scientist.
 * [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
 * [Ji Lucas](http://www.linkedin.com/in/jilucas) - Lead Software Architect.
@@ -14,13 +14,13 @@ As of August 2016, the team that is actively contributing to AIDR includes:
 * [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
 
 # Alumni
-* [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Project co-leads.
+* [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Former project co-leads.
 * Noora Mohamed Al Emadi - Software Developer.
 * Dhruv Sharma - Software Developer.
 
 # Project history
 
-The AIDR project was started in 2013 by [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) at the [Qatar Computing Research Institute](http://www.qcri.qa/) (QCRI).
+The AIDR project was started in 2013 by [Patrick Meier](http://irevolution.net/), [Carlos Castillo](http://www.chato.cl/research/), and [Muhammad Imran](http://mimran.me) at the [Qatar Computing Research Institute](http://www.qcri.qa/) (QCRI).
 
 The initial requirements for AIDR were collected by Patrick Meier in collaboration with Justine Mackinnon and Peter Mosur. Sarah Vieweg contributed user experience ideas and a user study.
 
