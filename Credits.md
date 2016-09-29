@@ -14,7 +14,7 @@ As of August 2016, the team that is actively contributing to AIDR includes:
 * [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
 
 # Alumni
-* [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - project leads.
+* [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Project leads.
 * Noora Mohamed Al Emadi - Software Developer.
 * Dhruv Sharma - Software Developer.
 
