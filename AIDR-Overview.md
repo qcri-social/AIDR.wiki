@@ -19,6 +19,6 @@ While the Collector is a word-filter, the Tagger is a topic-filter. The tagger c
 Once this is done, the "Tagger" automatically applies the classifier to incoming tweets collected in real-time using the Collector. All new tweets that relate to infrastructure damage (or other category) are automatically tagged and displayed on the Tagger, which you can use to power a live dashboard and/or crisis map.
 
 * **Want to see AIDR in action? Take a look at our [video walk-through](https://youtu.be/FPHPi0LYz7o).**
-* Ready to try AIDR? Take a look at the [Operator's manual](AIDR Operator's manual)
+
 
 AIDR is licensed under an [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html) license.
