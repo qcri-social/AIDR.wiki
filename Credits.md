@@ -1,27 +1,22 @@
-
 # Current team
 
-As of August 2016 the project is co-led by [Muhammad Imran](http://mimran.me/) and [Ji Lucas](http://www.linkedin.com/in/jilucas) who head the scientific and engineering teams respectively.
-
-The engineering team consists of:
-* [Aman Agrawal](https://github.com/amanagrawal9) - Software Developer.
-* [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
-* [Ji Lucas](http://www.linkedin.com/in/jilucas) - Lead Software Architect.
-* [Kushalkant Goyal](https://github.com/kushalkantgoyal) - Software Developer. 
-* [Latika Bhurani](https://github.com/latika-bhurani) - Software Developer.
-* [Meghna Singh](https://www.linkedin.com/in/meghnas) - Software Developer.
+As of Nov.20, 2016 the project is co-led by [Muhammad Imran](http://mimran.me/).
 
 And the Scientific is made up on:
 * [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
-* [Jaideep Srivastava](https://www.linkedin.com/in/jaideep-srivastava-50230) - Science Adviser.
 * [Muhammad Imran](http://mimran.me/) - Project and Science lead.
-* [Wei Gao](http://qcri.org/our-people/bio?pid=44&par=acc&name=WeiGao) - Scientist.
 
 
 # Alumni
 * [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Project leads.
 * Noora Mohamed Al Emadi - Software Developer.
 * Dhruv Sharma - Software Developer.
+* [Aman Agrawal](https://github.com/amanagrawal9) - Software Developer.
+* [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
+* [Ji Lucas](http://www.linkedin.com/in/jilucas) - Lead Software Architect.
+* [Kushalkant Goyal](https://github.com/kushalkantgoyal) - Software Developer. 
+* [Latika Bhurani](https://github.com/latika-bhurani) - Software Developer.
+* [Meghna Singh](https://www.linkedin.com/in/meghnas) - Software Developer.
 
 # Project history
 
