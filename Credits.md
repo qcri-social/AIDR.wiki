@@ -1,6 +1,6 @@
 # Current team
 
-As of Nov.20, 2016 the project is co-led by [Muhammad Imran](http://mimran.me/).
+As of Nov.20, 2016 the project is led by [Muhammad Imran](http://mimran.me/).
 * [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
 * [Muhammad Imran](http://mimran.me/) - Project and Science lead.
 
