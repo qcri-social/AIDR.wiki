@@ -6,15 +6,16 @@ As of Nov.20, 2016 the project is led by [Muhammad Imran](http://mimran.me/).
 
 
 # Alumni
-* [Patrick Meier](http://irevolution.net/) and [Carlos Castillo](http://www.chato.cl/research/) - Project leads.
-* Noora Mohamed Al Emadi - Software Developer.
-* Dhruv Sharma - Software Developer.
 * [Aman Agrawal](https://github.com/amanagrawal9) - Software Developer.
+* [Carlos Castillo](http://www.chato.cl/research/) - Project lead.
 * [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
+* Dhruv Sharma - Software Developer.
 * [Ji Lucas](http://www.linkedin.com/in/jilucas) - Lead Software Architect.
 * [Kushalkant Goyal](https://github.com/kushalkantgoyal) - Software Developer. 
 * [Latika Bhurani](https://github.com/latika-bhurani) - Software Developer.
 * [Meghna Singh](https://www.linkedin.com/in/meghnas) - Software Developer.
+* Noora Mohamed Al Emadi - Software Developer.
+* [Patrick Meier](http://irevolution.net/) - Project lead.
 
 # Project history
 
