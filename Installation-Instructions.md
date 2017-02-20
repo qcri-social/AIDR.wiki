@@ -137,9 +137,17 @@ If you want to deploy (or undeploy) all the modules which are a part of the AIDR
  * Set the environment variables correctly to match your installation.
  * Set the correct application names and JDBC resource names.
  * Set the db username and password wherever necessary. Default username: aidr_admin and password: aidr_admin
+ * Please copy the following jar files to this glassfish4/glassfish/modules directory in your machine. 
+- guava.jar
+- jackson-core-2.4.0-rc4-20140529.184520-13.jar
+- jackson-annotations-2.4.0.jar
+- jackson-databind-2.4.2.jar
+- remotecontent.jar
+
 * Run the `deploy.sh` script:
 
     `sh deploy.sh deploy`
+
 
 **NOTE 1:** The argument to the `deploy.sh` script can be `deploy` (starts a glassfish domain, created JDBC resources and deploys the various modules on glassfish), `undeploy` (undeploys all the modules from the glassfish server, removes the JDBC resources and shuts down the glassfish domain), or `undeploy-deploy` (undeploys the app first then deploys it).
 
