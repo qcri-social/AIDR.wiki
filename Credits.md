@@ -1,13 +1,11 @@
 # Current team
 
-As of Nov.20, 2016 the project is led by [Muhammad Imran](http://mimran.me/).
-* [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
 * [Muhammad Imran](http://mimran.me/) - Project and Science lead.
+* [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
 * [Firoj Alam](https://sites.google.com/site/firojalam/) - Post Doctoral Researcher
-* Dat Nguyen - Research Assistant
-
 
 # Alumni
+* Dat Nguyen - Research Assistant
 * [Aman Agrawal](https://github.com/amanagrawal9) - Software Developer.
 * [Carlos Castillo](http://www.chato.cl/research/) - Project lead.
 * [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
