@@ -12,7 +12,7 @@
 * [Carlos Castillo](http://www.chato.cl/research/) - Project lead.
 * [Christine Jackson](https://plus.google.com/108085866183414330126/about) - UI/UX Developer.
 * Dhruv Sharma - Software Developer.
-* [Ji Lucas](http://www.linkedin.com/in/jilucas) - Lead Software Architect.
+* [Ji Lucas](http://www.linkedin.com/in/jilucas) - Senior Software Engineer.
 * [Kushalkant Goyal](https://github.com/kushalkantgoyal) - Software Developer. 
 * [Latika Bhurani](https://github.com/latika-bhurani) - Software Developer.
 * [Meghna Singh](https://www.linkedin.com/in/meghnas) - Software Developer.
