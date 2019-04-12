@@ -1,6 +1,6 @@
 # Current team
 
-* [Muhammad Imran](http://mimran.me/) - Project and Science lead.
+* [Muhammad Imran](http://mimran.me/) - Project and Science lead
 * [Ferda Ofli](http://qcri.org/our-people/bio?pid=173&par=acc&name=FerdaOfli) - Computer Vision Science lead.
 * [Firoj Alam](https://sites.google.com/site/firojalam/) - Post Doctoral Researcher
 * Umair Qazi - Research Assistant/Software Engineer
